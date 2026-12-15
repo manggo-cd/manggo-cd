@@ -29,7 +29,8 @@ I'm a big believer that things always work out in the end.
 
 ## Connect With Me
 **LinkedIn:** https://linkedin.com/in/dzhou05  
-**Email:** danielzhou.nc@gmail.com
+**Email:** danielzhou.nc@gmail.com 
+
 Happy to connect, work on projects, or talk about anything :)
 <!---
 <picture>

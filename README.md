@@ -17,9 +17,8 @@ Previously at:
   
 Thanks for stopping by! Happy to connect, work on projects, or talk about anything :)
 -->
-## Hi, I'm Daniel! 👋
-I'm a CS + Masters of Management dual degree student @ [The University of British Columbia](https://www.ubc.ca/). I carry a passion and appreciation for many things in life.
-  Recently I've been learning more about trading-system design and low-latency architecture.
+## Hi, I'm Daniel
+I enjoy the little things.
 I'm a big believer that things always work out in the end.
 
 ## Experience:
@@ -31,7 +30,7 @@ I'm a big believer that things always work out in the end.
 ## Connect With Me
 **LinkedIn:** https://linkedin.com/in/dzhou05  
 **Email:** danielzhou.nc@gmail.com
-Thanks for stopping by! Happy to connect, work on projects, or talk about anything :)
+Happy to connect, work on projects, or talk about anything :)
 <!---
 <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manggo-cd/manggo-cd/output/github-snake-dark.svg" />
